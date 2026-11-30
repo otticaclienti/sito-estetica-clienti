@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://estetica-premium.it/sitemap.xml
